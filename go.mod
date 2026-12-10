@@ -1,6 +1,6 @@
 module github.com/hbstack/theme
 
-go 1.19
+go 1.23.4
 
 require (
 	github.com/GoogleChrome/workbox v7.4.1+incompatible // indirect
@@ -94,7 +94,7 @@ require (
 	github.com/hugomods/seo/modules/translations v0.1.1 // indirect
 	github.com/hugomods/seo/modules/twitter-cards v0.1.1 // indirect
 	github.com/hugomods/shortcodes v0.25.1 // indirect
-	github.com/hugomods/simple-icons v13.21.0+incompatible // indirect
+	github.com/hugomods/simple-icons/v14 v14.0.1 // indirect
 	github.com/hugomods/snackbar v0.1.2 // indirect
 	github.com/hugomods/workbox v0.1.0 // indirect
 	github.com/jakearchibald/idb v8.0.4+incompatible // indirect
